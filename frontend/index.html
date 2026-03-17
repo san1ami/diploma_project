@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit KG | Dark Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="menu-btn" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+    </div>
+
+    <nav id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">Visit<span>KG</span></div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Главная</a></li>
+            <li><a href="issyk-kul.html">Иссык-Куль</a></li>
+            <li><a href="mountains.html">Горные базы</a></li>
+            <li><a href="contact.html">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <div class="main-content" id="content">
+        <header class="glass-header">
+            <h1>Каталог отдыха <span>КР</span></h1>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Поиск локации...">
+            </div>
+        </header>
+
+        <section class="container">
+            <div class="filter-bar">
+                <button class="filter-btn active" onclick="filterResorts('all', this)">Все</button>
+                <button class="filter-btn" onclick="filterResorts('premium', this)">Премиум</button>
+                <button class="filter-btn" onclick="filterResorts('family', this)">Семейный</button>
+            </div>
+
+            <div id="resortGrid" class="resort-grid">
+                </div>
+        </section>
+    </div>
+
+    <div id="bookingModal" class="modal">
+    <div class="modal-content glass">
+        <span class="close-modal" onclick="closeBooking()">&times;</span>
+        <h2 id="modalResortTitle">Забронировать отдых</h2>
+        
+        <div class="input-group">
+            <label>Ваше имя</label>
+            <input type="text" id="userNameInput" placeholder="Введите имя" required>
+        </div>
+        
+        <div class="input-group">
+            <label>Телефон</label>
+            <input type="tel" id="userPhoneInput" placeholder="+996 (___) __ __ __" required>
+        </div>
+        <div class="input-group">
+    <label>Дата заезда</label>
+    <input type="date" id="bookingDateInput" required>
+    </div>
+
+        <div style="display: flex; gap: 10px; margin-top: 20px;">
+            <button type="button" class="filter-btn active" onclick="submitBooking(event)" style="flex: 1;">Подтвердить</button>
+            <button type="button" class="filter-btn" onclick="closeBooking()" style="flex: 1; background: #334155;">Отмена</button>
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+    <script src="app.js"></script>
+</body>
+</html>

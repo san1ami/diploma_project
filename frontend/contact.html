@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisitKG | Контакты</title>
+    <link rel="stylesheet" href="style.css"> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="menu-btn" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+    </div>
+
+    <nav id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">Visit<span>KG</span></div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="issyk-kul.html">Иссык-Куль</a></li>
+            <li><a href="mountains.html">Горные базы</a></li>
+            <li><a href="contact.html" class="active">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+    <section class="hero-video-section">
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="https://v1.keepright.io/mountain-clouds.mp4" type="video/mp4">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Ваш браузер не поддерживает видео.
+    </video>
+    <div class="video-overlay">
+        <div class="glass-header">
+            <h1>Свяжитесь с <span>Нами</span></h1>
+            <p>VisitKG — твой надежный проводник по зонам отдыха Кыргызстана</p>
+        </div>
+    </div>
+</section>
+
+    <section class="info-section">
+        <div class="info-row">
+            <div class="info-image">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="Support">
+            </div>
+            <div class="info-text">
+                <h2>Мы помогаем с выбором</h2>
+                <p>Наш сайт — это не просто каталог. Мы анализируем ваши предпочтения и подбираем именно те курорты, которые соответствуют вашим ожиданиям и бюджету.</p>
+            </div>
+        </div>
+
+        <div class="info-row reverse">
+            <div class="info-image">
+                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80" alt="Nature">
+            </div>
+            <div class="info-text">
+                <h2>Проверенные локации</h2>
+                <p>От лазурного берега Иссык-Куля до заснеженных пиков Тянь-Шаня. Мы лично проверяем актуальность информации, чтобы ваш отдых ничто не омрачило.</p>
+            </div>
+        </div>
+
+        <div class="info-row">
+            <div class="info-image">
+                <div class="contact-mini-card">
+                    <p>📍 Бишкек, пр. Чуй 123</p>
+                    <p>📞 +996 (555) 00-00-00</p>
+                    <p>✉️ info@visitkg.com</p>
+                </div>
+            </div>
+            <div class="info-text">
+                <h2>Всегда на связи</h2>
+                <p>Есть вопросы или предложения? Мы открыты к сотрудничеству и готовы ответить на любые ваши вопросы в любое время суток.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+    <script src="app.js"></script>
+</body>
+</html>
